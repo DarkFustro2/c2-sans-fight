@@ -3077,7 +3077,7 @@
                                 <action id="-28" name="Set effect parameter" sid="5116171442106528" type="PlayerHeart">
                                     <param id="0" name="Effect">&quot;Tint&quot;</param>
                                     <param id="1" name="Parameter index">0</param>
-                                    <param id="2" name="Value">100</param>
+                                    <param id="2" name="Value">0</param>
                                 </action>
                                 <action id="-28" name="Set effect parameter" sid="423629751144969" type="PlayerHeart">
                                     <param id="0" name="Effect">&quot;Tint&quot;</param>
@@ -3087,7 +3087,7 @@
                                 <action id="-28" name="Set effect parameter" sid="4676225309275375" type="PlayerHeart">
                                     <param id="0" name="Effect">&quot;Tint&quot;</param>
                                     <param id="1" name="Parameter index">2</param>
-                                    <param id="2" name="Value">0</param>
+                                    <param id="2" name="Value">100</param>
                                 </action>
                             </actions>
                         </event-block>
@@ -3110,17 +3110,17 @@
                                 <action id="-28" name="Set effect parameter" sid="8525159300148916" type="PlayerHeart">
                                     <param id="0" name="Effect">&quot;Tint&quot;</param>
                                     <param id="1" name="Parameter index">0</param>
-                                    <param id="2" name="Value">0</param>
+                                    <param id="2" name="Value">100</param>
                                 </action>
                                 <action id="-28" name="Set effect parameter" sid="1224258952403967" type="PlayerHeart">
                                     <param id="0" name="Effect">&quot;Tint&quot;</param>
                                     <param id="1" name="Parameter index">1</param>
-                                    <param id="2" name="Value">23.53</param>
+                                    <param id="2" name="Value">75</param>
                                 </action>
                                 <action id="-28" name="Set effect parameter" sid="9069255816298874" type="PlayerHeart">
                                     <param id="0" name="Effect">&quot;Tint&quot;</param>
                                     <param id="1" name="Parameter index">2</param>
-                                    <param id="2" name="Value">100</param>
+                                    <param id="2" name="Value">50</param>
                                 </action>
                             </actions>
                         </event-block>
@@ -8356,7 +8356,7 @@
                         <action id="-28" name="Set effect parameter" sid="5964618853624794" type="PlayerHeart">
                             <param id="0" name="Effect">&quot;Tint&quot;</param>
                             <param id="1" name="Parameter index">0</param>
-                            <param id="2" name="Value">100</param>
+                            <param id="2" name="Value">0</param>
                         </action>
                         <action id="-28" name="Set effect parameter" sid="1869931179172857" type="PlayerHeart">
                             <param id="0" name="Effect">&quot;Tint&quot;</param>
@@ -8366,7 +8366,7 @@
                         <action id="-28" name="Set effect parameter" sid="8131879753061854" type="PlayerHeart">
                             <param id="0" name="Effect">&quot;Tint&quot;</param>
                             <param id="1" name="Parameter index">2</param>
-                            <param id="2" name="Value">0</param>
+                            <param id="2" name="Value">100</param>
                         </action>
                         <action id="-26" name="Move to layer" sid="7610402866104371" type="PlayerHeart">
                             <param id="0" name="Layer">&quot;Overlay&quot;</param>
